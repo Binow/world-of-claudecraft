@@ -4091,6 +4091,14 @@ export const pt_BR: EnTranslations = {
         "gardenBlurb": "Um reino labirinto de sebes ainda aparado por nenhum jardineiro que alguém já tenha visto, ao qual se entra passando por Hedgewick e seus pátios de fontes.",
         "galeName": "Galecrest",
         "galeBlurb": "Falésias marítimas e colinas uivantes onde o vento nunca descansa e Wickharbor tranca bem suas portas.",
+        "glasswake_coastName": "Glasswake Coast",
+        "glasswake_coastBlurb": "A glass-bright coast where the first planar breach split the sea.",
+        "cinderstep_expanseName": "Cinderstep Expanse",
+        "cinderstep_expanseBlurb": "An upward-burning waste where breach-forges build an alien army.",
+        "umbral_marchName": "Umbral March",
+        "umbral_marchBlurb": "A midnight country where shadows steal names from the living.",
+        "crownfall_frontierName": "Crownfall Frontier",
+        "crownfall_frontierBlurb": "The broken Meridian Crown turns above the final breach.",
         "levelsCap": "Nível {level}"
       },
       "group": {
@@ -4994,6 +5002,18 @@ export const pt_BR: EnTranslations = {
       "galeBlurb": "Falésias marítimas e colinas uivantes onde o vento nunca descansa, o Velho Farol nunca se apaga, e Wickharbor tranca bem suas portas.",
       "jungleBlurb": "Um emaranhado tropical de palmeiras, areia branca e pássaros barulhentos, com a cidade-praia de Drifthaven mantendo uma fogueira acesa na orla.",
       "gardenBlurb": "Um reino-jardim labirinto de sebes ainda aparado por nenhum jardineiro que alguém já tenha visto, ao qual se entra passando por Hedgewick e seus pátios de fontes.",
+      "glasswake_coastBlurb": "A coast of suspended seas and mirror-bright scars, defended from Vigil Harbor.",
+      "cinderstep_expanseBlurb": "A burning frontier where fire falls upward into the enemy forges.",
+      "umbral_marchBlurb": "A land trapped at midnight, held back by the lanterns of one last bastion.",
+      "crownfall_frontierBlurb": "A battlefield caught across broken hours beneath the Meridian Crown.",
+      "glasswake_coastGreeting": "Charts are promises. The sea has broken every one of mine.",
+      "glasswake_coastGreeter": "Navigator Sera, Vigil Harbor",
+      "cinderstep_expanseGreeting": "We will break the forge before it shapes another soldier.",
+      "cinderstep_expanseGreeter": "Marshal Vael, Emberward",
+      "umbral_marchGreeting": "Say your name aloud, and draw steel if the dark answers first.",
+      "umbral_marchGreeter": "Sister Lume, Lantern Bastion",
+      "crownfall_frontierGreeting": "We lost seven times. The eighth hour belongs to you.",
+      "crownfall_frontierGreeter": "Chronarch Ren, Last Meridian",
       "valeGreeting": "Mantenha sua lâmina por perto. O Vale não é mais o que era.",
       "valeGreeter": "Marechal Redbrook, Eastbrook",
       "marshGreeting": "Pare no portão. Passando aqueles juncos, o brejo faz a matança por nós.",
@@ -5033,6 +5053,10 @@ export const pt_BR: EnTranslations = {
       "galePlaceNotes": "Wickharbor se inclina contra o vento. A Trilha do Vento é a estrada litorânea que leva até lá; as Colinas Uivantes se estendem sem árvores sob a ventania; o Velho Farol arde desde que alguém possa se lembrar; o Despenhadeiro cai a pique até a água; os Campos dos Destroços mantêm a costa honesta; e o Lago Espelho é a única coisa parada em todo o reino.",
       "junglePlaceNotes": "Drifthaven mantém sua fogueira na praia. A Foz Emaranhada é onde o rio encontra a muralha verde; a Praia das Palmeiras corre branca e quente ao longo da arrebentação; o Emaranhado de Esmeralda e o Vinefall engolem o interior; a Lagoa de Safira brilha clara e profunda; e o Ídolo Submerso vigia sob a água.",
       "gardenPlaceNotes": "Hedgewick espera no Portão do Jardim. A Alameda do Parterre floresce em cores bem aparadas; o Castelo de Dawnhold treina seus cavaleiros atrás de muros novos; a Lagoa das Pétalas flutua rosa o ano todo; o Velho Moinho gira sobre seus próprios canteiros em anel; o Grande Labirinto reorganiza seus caminhos para cada visitante, seus arcos vigiados por raposas de folhas; a Vigia do Norte guarda a estrada de saída; a Bacia dos Lírios repousa além de tudo; e o Pátio da Fonte ainda corre límpido no coração do jardim.",
+      "glasswake_coastPlaceNotes": "Vigil Harbor watches the Mirror Strand and the Tidebreak Scar.",
+      "cinderstep_expansePlaceNotes": "Emberward faces the Falling Furnace and Ashen Convergence.",
+      "umbral_marchPlaceNotes": "Lantern Bastion guards the Long Shadow and the Null Cathedral.",
+      "crownfall_frontierPlaceNotes": "Last Meridian stands before the Broken Hours and Crownfall.",
       "gladeTitle": "Um canto tranquilo: Clareira de Brightwood",
       "gladeBody": "Nem toda história no Vale fala dos mortos. Ao norte, uma clareira ensolarada chamada Brightwood Glade mantém seu próprio ritmo mais gentil, só trilhas silenciosas e luz salpicada sob os galhos. É um contraponto suave à trilha que você segue, e vale ser vista quando a estrada lhe der espaço para vaguear.",
       "worldBossTitle": "Quando o pico desperta: o chefe mundial",
@@ -13585,6 +13609,54 @@ export const pt_BR: EnTranslations = {
       "wildheart_high_priest": {
         "name": "Zulgar, Voz da Bacia"
       },
+      "glasswake_siren": {
+        "name": "Glasswake Siren"
+      },
+      "mirrorclaw": {
+        "name": "Mirrorclaw"
+      },
+      "tidebreak_reaver": {
+        "name": "Tidebreak Reaver"
+      },
+      "ixara_tide_unmade": {
+        "name": "Ixara, Tide Unmade"
+      },
+      "cinderstep_forgeling": {
+        "name": "Cinderstep Forgeling"
+      },
+      "furnace_hound": {
+        "name": "Furnace Hound"
+      },
+      "convergence_binder": {
+        "name": "Convergence Binder"
+      },
+      "magron_forge_tyrant": {
+        "name": "Magron the Forge Tyrant"
+      },
+      "shadow_lost": {
+        "name": "Shadow-Lost"
+      },
+      "null_acolyte": {
+        "name": "Null Acolyte"
+      },
+      "memory_devourer": {
+        "name": "Memory Devourer"
+      },
+      "vespera_name_eater": {
+        "name": "Vespera the Name-Eater"
+      },
+      "hourless_soldier": {
+        "name": "Hourless Soldier"
+      },
+      "crownshard_drake": {
+        "name": "Crownshard Drake"
+      },
+      "meridian_breaker": {
+        "name": "Meridian Breaker"
+      },
+      "aevum_crown_beyond": {
+        "name": "Aevum, Crown Beyond Time"
+      },
       "ironvein_foreman": {
         "name": "Capataz Veio de Ferro"
       },
@@ -14147,6 +14219,26 @@ export const pt_BR: EnTranslations = {
         "name": "Alquimista Verane",
         "title": "Mestre do Boticário",
         "greeting": "Meça duas vezes e despeje uma vez, {className}. O boticário não tem paciência com reagentes derramados."
+      },
+      "navigator_sera": {
+        "name": "Navigator Sera",
+        "title": "Warden of Vigil Harbor",
+        "greeting": "Charts are promises. The sea has broken every one of mine."
+      },
+      "marshal_vael": {
+        "name": "Marshal Vael",
+        "title": "Commander of Emberward",
+        "greeting": "The enemy forges soldiers from the breach itself. We will break the mold."
+      },
+      "sister_lume": {
+        "name": "Sister Lume",
+        "title": "Keeper of the Last Lantern",
+        "greeting": "Say your name aloud. If the March answers first, draw your weapon."
+      },
+      "chronarch_ren": {
+        "name": "Chronarch Ren",
+        "title": "Warden of the Last Meridian",
+        "greeting": "We have lost this battle seven times. You are the difference the eighth hour did not contain."
       },
       "tidewatcher_ondrel": {
         "name": "Ondrel Vane",
@@ -16207,6 +16299,86 @@ export const pt_BR: EnTranslations = {
           }
         }
       },
+      "q_sr_first_shard": {
+        "title": "The First Shard",
+        "text": "The breach strengthens while the first shard remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The First Shard objective"
+          }
+        }
+      },
+      "q_sr_tide_unmade": {
+        "title": "The Tide Unmade",
+        "text": "The breach strengthens while the tide unmade remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Tide Unmade objective"
+          }
+        }
+      },
+      "q_sr_fire_without_fuel": {
+        "title": "Fire Without Fuel",
+        "text": "The breach strengthens while fire without fuel remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Fire Without Fuel objective"
+          }
+        }
+      },
+      "q_sr_forge_tyrant": {
+        "title": "The Forge Tyrant",
+        "text": "The breach strengthens while the forge tyrant remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Forge Tyrant objective"
+          }
+        }
+      },
+      "q_sr_lanterns_against_night": {
+        "title": "Lanterns Against Night",
+        "text": "The breach strengthens while lanterns against night remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Lanterns Against Night objective"
+          }
+        }
+      },
+      "q_sr_name_eater": {
+        "title": "The Name-Eater",
+        "text": "The breach strengthens while the name-eater remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Name-Eater objective"
+          }
+        }
+      },
+      "q_sr_the_last_meridian": {
+        "title": "The Last Meridian",
+        "text": "The breach strengthens while the last meridian remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Last Meridian objective"
+          }
+        }
+      },
+      "q_sr_crown_beyond_time": {
+        "title": "Crown Beyond Time",
+        "text": "The breach strengthens while crown beyond time remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Crown Beyond Time objective"
+          }
+        }
+      },
       "q_drowned_choir": {
         "title": "O Coro Afogado",
         "text": "Os vadeadores não agem sozinhos. Entre eles caminham os Devotos Afogados — o culto que afundou com o templo, ainda em suas vestes apodrecidas, ainda cantando a prece desde as rochas da costa. Silencie oito deles e traga-me seis das oferendas que carregam. Eu gostaria de saber o que pretendem dar à sua deusa.",
@@ -16671,6 +16843,66 @@ export const pt_BR: EnTranslations = {
           },
           "4": {
             "label": "Os Campos das Fendas"
+          }
+        }
+      },
+      "glasswake_coast": {
+        "name": "Glasswake Coast",
+        "welcome": "The sea hangs in shining walls above a coast cut by the first planar breach.",
+        "pois": {
+          "0": {
+            "label": "Vigil Harbor"
+          },
+          "1": {
+            "label": "The Mirror Strand"
+          },
+          "2": {
+            "label": "Tidebreak Scar"
+          }
+        }
+      },
+      "cinderstep_expanse": {
+        "name": "Cinderstep Expanse",
+        "welcome": "Fire falls upward across the Expanse, feeding an army forged between worlds.",
+        "pois": {
+          "0": {
+            "label": "Emberward"
+          },
+          "1": {
+            "label": "The Falling Furnace"
+          },
+          "2": {
+            "label": "Ashen Convergence"
+          }
+        }
+      },
+      "umbral_march": {
+        "name": "Umbral March",
+        "welcome": "Noonday casts a midnight shadow here, and names fade from abandoned graves.",
+        "pois": {
+          "0": {
+            "label": "Lantern Bastion"
+          },
+          "1": {
+            "label": "The Long Shadow"
+          },
+          "2": {
+            "label": "Null Cathedral"
+          }
+        }
+      },
+      "crownfall_frontier": {
+        "name": "Crownfall Frontier",
+        "welcome": "Fragments of the Meridian Crown turn above the final breach, each caught in a different hour.",
+        "pois": {
+          "0": {
+            "label": "Last Meridian"
+          },
+          "1": {
+            "label": "The Broken Hours"
+          },
+          "2": {
+            "label": "Crownfall"
           }
         }
       }

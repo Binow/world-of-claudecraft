@@ -39,7 +39,7 @@ describe('rift SFX wiring: portal spawn + entry (src/sim/rift/fx.ts riftFx)', ()
     sim.drainEvents();
     const portal = sim.entities.get(sim.naturalRiftPortals[0].id)!;
     const pid = sim.player.id;
-    sim.setPlayerLevel(20); // RIFT_MIN_LEVEL; below it entry is denied and no fx fires
+    sim.setPlayerLevel(40); // RIFT_MIN_LEVEL; below it entry is denied and no fx fires
     sim.enterRift(portal.riftSeed!, portal.riftBaseLevel!, pid, undefined, portal);
     const events = sim.drainEvents();
     const enter = events.find((e) => e.type === 'spellfxAt' && e.sfxKey === 'rift_portal_enter');

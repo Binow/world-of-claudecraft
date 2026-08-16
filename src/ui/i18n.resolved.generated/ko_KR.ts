@@ -4091,6 +4091,14 @@ export const ko_KR: EnTranslations = {
         "gardenBlurb": "헤지윅과 분수 안뜰을 지나 들어서는, 아무도 본 적 없는 정원사가 여태 다듬고 있는 미로 정원의 나라.",
         "galeName": "게일크레스트",
         "galeBlurb": "바람이 한시도 쉬지 않고, 윅하버가 문을 굳게 닫아거는 해안 절벽과 울부짖는 구릉.",
+        "glasswake_coastName": "Glasswake Coast",
+        "glasswake_coastBlurb": "A glass-bright coast where the first planar breach split the sea.",
+        "cinderstep_expanseName": "Cinderstep Expanse",
+        "cinderstep_expanseBlurb": "An upward-burning waste where breach-forges build an alien army.",
+        "umbral_marchName": "Umbral March",
+        "umbral_marchBlurb": "A midnight country where shadows steal names from the living.",
+        "crownfall_frontierName": "Crownfall Frontier",
+        "crownfall_frontierBlurb": "The broken Meridian Crown turns above the final breach.",
         "levelsCap": "{level}레벨"
       },
       "group": {
@@ -4994,6 +5002,18 @@ export const ko_KR: EnTranslations = {
       "galeBlurb": "바람이 한시도 쉬지 않는 바다 절벽과 울부짖는 구릉. 올드 비컨은 결코 꺼지지 않고, 윅하버는 문을 굳게 걸어 잠급니다.",
       "jungleBlurb": "야자수와 백사장, 요란한 새들이 뒤엉킨 열대의 밀림. 해변 마을 드리프트헤이븐이 물가에 불을 피워 둡니다.",
       "gardenBlurb": "아무도 본 적 없는 정원사가 여전히 다듬고 있는 산울타리 미로의 정원 세계. 헤지윅과 그 분수 안뜰을 지나 들어섭니다.",
+      "glasswake_coastBlurb": "A coast of suspended seas and mirror-bright scars, defended from Vigil Harbor.",
+      "cinderstep_expanseBlurb": "A burning frontier where fire falls upward into the enemy forges.",
+      "umbral_marchBlurb": "A land trapped at midnight, held back by the lanterns of one last bastion.",
+      "crownfall_frontierBlurb": "A battlefield caught across broken hours beneath the Meridian Crown.",
+      "glasswake_coastGreeting": "Charts are promises. The sea has broken every one of mine.",
+      "glasswake_coastGreeter": "Navigator Sera, Vigil Harbor",
+      "cinderstep_expanseGreeting": "We will break the forge before it shapes another soldier.",
+      "cinderstep_expanseGreeter": "Marshal Vael, Emberward",
+      "umbral_marchGreeting": "Say your name aloud, and draw steel if the dark answers first.",
+      "umbral_marchGreeter": "Sister Lume, Lantern Bastion",
+      "crownfall_frontierGreeting": "We lost seven times. The eighth hour belongs to you.",
+      "crownfall_frontierGreeter": "Chronarch Ren, Last Meridian",
       "valeGreeting": "칼을 가까이 두시오. 골짜기는 예전 같지 않으니.",
       "valeGreeter": "레드브룩 원수, 이스트브룩",
       "marshGreeting": "문에서 멈추시오. 저 갈대밭 너머에서는, 습지가 우리 대신 죽이는 일을 하니까.",
@@ -5033,6 +5053,10 @@ export const ko_KR: EnTranslations = {
       "galePlaceNotes": "윅하버는 바람에 몸을 기울인 채 서 있습니다. 바람길은 절벽을 따라 들어오는 길이고, 울부짖는 구릉은 강풍 아래 나무 한 그루 없이 굽이칩니다. 올드 비컨은 누구도 기억하지 못할 만큼 오래 타올랐고, 절단 절벽은 물까지 곧장 떨어지며, 난파선 벌판은 이 해안을 정직하게 만듭니다. 그리고 거울 호수는 이 지역 전체에서 유일하게 고요한 것입니다.",
       "junglePlaceNotes": "드리프트헤이븐은 해변에 불을 피워 둡니다. 덩굴 어귀는 강이 초록 장벽과 만나는 곳이고, 야자 백사장은 파도를 따라 희고 따뜻하게 이어집니다. 에메랄드 밀림과 덩굴폭포 숲은 내륙을 삼키고, 사파이어 석호는 맑고 깊게 빛나며, 가라앉은 신상은 물밑에서 지켜봅니다.",
       "gardenPlaceNotes": "헤지윅은 정원 문 앞에서 기다립니다. 화단 산책로는 잘 다듬어진 빛깔로 피어나고, 던홀드 성은 새 성벽 뒤에서 기사들을 조련합니다. 꽃잎 연못은 일 년 내내 분홍빛으로 떠다니고, 오래된 풍차는 제 둘레의 고리 화단 위에서 돌아갑니다. 대미로는 손님이 올 때마다 제 예법을 새로 고쳐 짜며, 그 아치는 잎사귀 여우들이 지킵니다. 북쪽 감시초소는 출구 길을 지키고, 수련 연못은 그 너머에 고요히 쉬며, 분수 안뜰은 정원의 심장에서 여전히 맑게 흐릅니다.",
+      "glasswake_coastPlaceNotes": "Vigil Harbor watches the Mirror Strand and the Tidebreak Scar.",
+      "cinderstep_expansePlaceNotes": "Emberward faces the Falling Furnace and Ashen Convergence.",
+      "umbral_marchPlaceNotes": "Lantern Bastion guards the Long Shadow and the Null Cathedral.",
+      "crownfall_frontierPlaceNotes": "Last Meridian stands before the Broken Hours and Crownfall.",
       "gladeTitle": "고요한 한구석: 브라이트우드 숲",
       "gladeBody": "계곡의 모든 이야기가 죽은 자들에 관한 것은 아닙니다. 북쪽에는 브라이트우드 숲이라 불리는 햇살 드는 숲이 있어, 가지 아래로 어른거리는 빛과 조용한 길과 함께 더 부드러운 고유한 리듬을 지킵니다. 당신이 따라가는 흔적에 대한 차분한 대비이며, 길이 잠시 여유를 줄 때 둘러볼 만한 곳입니다.",
       "worldBossTitle": "봉우리가 깨어날 때: 월드 보스",
@@ -13585,6 +13609,54 @@ export const ko_KR: EnTranslations = {
       "wildheart_high_priest": {
         "name": "분지의 목소리 줄가르"
       },
+      "glasswake_siren": {
+        "name": "Glasswake Siren"
+      },
+      "mirrorclaw": {
+        "name": "Mirrorclaw"
+      },
+      "tidebreak_reaver": {
+        "name": "Tidebreak Reaver"
+      },
+      "ixara_tide_unmade": {
+        "name": "Ixara, Tide Unmade"
+      },
+      "cinderstep_forgeling": {
+        "name": "Cinderstep Forgeling"
+      },
+      "furnace_hound": {
+        "name": "Furnace Hound"
+      },
+      "convergence_binder": {
+        "name": "Convergence Binder"
+      },
+      "magron_forge_tyrant": {
+        "name": "Magron the Forge Tyrant"
+      },
+      "shadow_lost": {
+        "name": "Shadow-Lost"
+      },
+      "null_acolyte": {
+        "name": "Null Acolyte"
+      },
+      "memory_devourer": {
+        "name": "Memory Devourer"
+      },
+      "vespera_name_eater": {
+        "name": "Vespera the Name-Eater"
+      },
+      "hourless_soldier": {
+        "name": "Hourless Soldier"
+      },
+      "crownshard_drake": {
+        "name": "Crownshard Drake"
+      },
+      "meridian_breaker": {
+        "name": "Meridian Breaker"
+      },
+      "aevum_crown_beyond": {
+        "name": "Aevum, Crown Beyond Time"
+      },
       "ironvein_foreman": {
         "name": "철맥 감독관"
       },
@@ -14147,6 +14219,26 @@ export const ko_KR: EnTranslations = {
         "name": "연금술사 베레인",
         "title": "약방의 주인",
         "greeting": "두 번 재고 한 번에 부어라, {className}. 약방에서는 쏟은 시약을 봐주지 않는다."
+      },
+      "navigator_sera": {
+        "name": "Navigator Sera",
+        "title": "Warden of Vigil Harbor",
+        "greeting": "Charts are promises. The sea has broken every one of mine."
+      },
+      "marshal_vael": {
+        "name": "Marshal Vael",
+        "title": "Commander of Emberward",
+        "greeting": "The enemy forges soldiers from the breach itself. We will break the mold."
+      },
+      "sister_lume": {
+        "name": "Sister Lume",
+        "title": "Keeper of the Last Lantern",
+        "greeting": "Say your name aloud. If the March answers first, draw your weapon."
+      },
+      "chronarch_ren": {
+        "name": "Chronarch Ren",
+        "title": "Warden of the Last Meridian",
+        "greeting": "We have lost this battle seven times. You are the difference the eighth hour did not contain."
       },
       "tidewatcher_ondrel": {
         "name": "온드렐 베인",
@@ -16207,6 +16299,86 @@ export const ko_KR: EnTranslations = {
           }
         }
       },
+      "q_sr_first_shard": {
+        "title": "The First Shard",
+        "text": "The breach strengthens while the first shard remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The First Shard objective"
+          }
+        }
+      },
+      "q_sr_tide_unmade": {
+        "title": "The Tide Unmade",
+        "text": "The breach strengthens while the tide unmade remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Tide Unmade objective"
+          }
+        }
+      },
+      "q_sr_fire_without_fuel": {
+        "title": "Fire Without Fuel",
+        "text": "The breach strengthens while fire without fuel remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Fire Without Fuel objective"
+          }
+        }
+      },
+      "q_sr_forge_tyrant": {
+        "title": "The Forge Tyrant",
+        "text": "The breach strengthens while the forge tyrant remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Forge Tyrant objective"
+          }
+        }
+      },
+      "q_sr_lanterns_against_night": {
+        "title": "Lanterns Against Night",
+        "text": "The breach strengthens while lanterns against night remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Lanterns Against Night objective"
+          }
+        }
+      },
+      "q_sr_name_eater": {
+        "title": "The Name-Eater",
+        "text": "The breach strengthens while the name-eater remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Name-Eater objective"
+          }
+        }
+      },
+      "q_sr_the_last_meridian": {
+        "title": "The Last Meridian",
+        "text": "The breach strengthens while the last meridian remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Last Meridian objective"
+          }
+        }
+      },
+      "q_sr_crown_beyond_time": {
+        "title": "Crown Beyond Time",
+        "text": "The breach strengthens while crown beyond time remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Crown Beyond Time objective"
+          }
+        }
+      },
       "q_drowned_choir": {
         "title": "익사한 성가대",
         "text": "물거리들은 홀로 움직이지 않는다네. 그들 사이를 익사한 신도들이 걷고 있지 — 신전과 함께 가라앉은 그 광신도들은, 썩어버린 제의를 여전히 걸친 채 물가 바위에서 부르던 기도를 아직도 노래하고 있네. 그들 중 여덟을 침묵시키고, 그들이 지닌 제물 여섯 개를 내게 가져오게. 그들이 그 여신에게 무엇을 바치려는지 알고 싶네.",
@@ -16671,6 +16843,66 @@ export const ko_KR: EnTranslations = {
           },
           "4": {
             "label": "균열의 들판"
+          }
+        }
+      },
+      "glasswake_coast": {
+        "name": "Glasswake Coast",
+        "welcome": "The sea hangs in shining walls above a coast cut by the first planar breach.",
+        "pois": {
+          "0": {
+            "label": "Vigil Harbor"
+          },
+          "1": {
+            "label": "The Mirror Strand"
+          },
+          "2": {
+            "label": "Tidebreak Scar"
+          }
+        }
+      },
+      "cinderstep_expanse": {
+        "name": "Cinderstep Expanse",
+        "welcome": "Fire falls upward across the Expanse, feeding an army forged between worlds.",
+        "pois": {
+          "0": {
+            "label": "Emberward"
+          },
+          "1": {
+            "label": "The Falling Furnace"
+          },
+          "2": {
+            "label": "Ashen Convergence"
+          }
+        }
+      },
+      "umbral_march": {
+        "name": "Umbral March",
+        "welcome": "Noonday casts a midnight shadow here, and names fade from abandoned graves.",
+        "pois": {
+          "0": {
+            "label": "Lantern Bastion"
+          },
+          "1": {
+            "label": "The Long Shadow"
+          },
+          "2": {
+            "label": "Null Cathedral"
+          }
+        }
+      },
+      "crownfall_frontier": {
+        "name": "Crownfall Frontier",
+        "welcome": "Fragments of the Meridian Crown turn above the final breach, each caught in a different hour.",
+        "pois": {
+          "0": {
+            "label": "Last Meridian"
+          },
+          "1": {
+            "label": "The Broken Hours"
+          },
+          "2": {
+            "label": "Crownfall"
           }
         }
       }

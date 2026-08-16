@@ -185,6 +185,16 @@ import {
 import { RIFT_ITEMS } from './content/rift/items';
 import { RIFT_MOBS } from './content/rift/mobs';
 import {
+  SHATTERED_REACH_CAMPS,
+  SHATTERED_REACH_MOBS,
+  SHATTERED_REACH_NPCS,
+  SHATTERED_REACH_PROPS,
+  SHATTERED_REACH_QUEST_ORDER,
+  SHATTERED_REACH_QUESTS,
+  SHATTERED_REACH_ROADS,
+  SHATTERED_REACH_ZONES,
+} from './content/shattered_reach';
+import {
   TEMPLE_CAMPS,
   TEMPLE_DUNGEON_DEFS,
   TEMPLE_DUNGEON_MOBS,
@@ -379,6 +389,7 @@ export const MOBS: Record<string, MobTemplate> = {
   ...EVERGARDEN_MOBS,
   ...GALECREST_MOBS,
   ...FARSHORE_MOBS,
+  ...SHATTERED_REACH_MOBS,
   // The Vale Cup boarball: an inert, non-hostile ball entity (never camp-spawned;
   // the match driver in social/vale_cup.ts spawns and despawns it).
   [VALE_CUP_BALL_TEMPLATE_ID]: VALE_CUP_BALL_MOB,
@@ -410,6 +421,7 @@ export const NPCS: Record<string, NpcDef> = {
   ...EVERGARDEN_NPCS,
   ...GALECREST_NPCS,
   ...FARSHORE_NPCS,
+  ...SHATTERED_REACH_NPCS,
   // The Spirit Healer template (dynamic: true, so the ctor's surface-placement
   // loop skips it). Kept in NPCS so the online client and world_entity_i18n can
   // resolve its name; spirit.ts spawns a copy at every graveyard.
@@ -436,6 +448,7 @@ export const QUESTS: Record<string, QuestDef> = {
   ...EVERGARDEN_QUESTS,
   ...GALECREST_QUESTS,
   ...FARSHORE_QUESTS,
+  ...SHATTERED_REACH_QUESTS,
 };
 
 export const QUEST_ORDER: string[] = [
@@ -454,6 +467,7 @@ export const QUEST_ORDER: string[] = [
   ...EVERGARDEN_QUEST_ORDER,
   ...GALECREST_QUEST_ORDER,
   ...FARSHORE_QUEST_ORDER,
+  ...SHATTERED_REACH_QUEST_ORDER,
 ];
 
 // The Book of Deeds catalog (content/deeds.ts) is deliberately NOT re-exported
@@ -487,6 +501,7 @@ export const CAMPS: CampDef[] = [
   ...EVERGARDEN_CAMPS,
   ...GALECREST_CAMPS,
   ...FARSHORE_CAMPS,
+  ...SHATTERED_REACH_CAMPS,
   // Quest-pass camp additions stay BELOW every original realm camp (the same
   // append-last draw-order rule as above): a new camp inserted mid-array would
   // shift every later camp's world-gen rng draws.
@@ -556,6 +571,7 @@ export const ROADS: { x: number; z: number }[][] = [
   ...EVERGARDEN_ROADS,
   ...GALECREST_ROADS,
   ...FARSHORE_ROADS,
+  ...SHATTERED_REACH_ROADS,
 ];
 
 // Paired overworld portals (src/sim/portals.ts checks these each tick).
@@ -588,6 +604,7 @@ export const PROPS: ZonePropsDef = mergeProps([
   EVERGARDEN_PROPS,
   GALECREST_PROPS,
   FARSHORE_PROPS,
+  SHATTERED_REACH_PROPS,
 ]);
 
 function mergeProps(sets: ZonePropsDef[]): ZonePropsDef {
@@ -669,6 +686,7 @@ export const ZONES: ZoneDef[] = [
   EVERGARDEN_ZONE,
   GALECREST_ZONE,
   FARSHORE_ZONE,
+  ...SHATTERED_REACH_ZONES,
 ];
 
 export const WORLD_SIZE = 360; // the original strip's width (one grid column)

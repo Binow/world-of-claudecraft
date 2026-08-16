@@ -108,7 +108,16 @@ export function tradeAccept(ctx: SimContext, pid?: number): void {
     return;
   }
   ctx.tradeInvites.delete(r.meta.entityId);
-  if (!ctx.players.get(invite.fromPid)) return;
+  const inviter = ctx.entities.get(invite.fromPid);
+  if (!ctx.players.get(invite.fromPid) || !inviter) return;
+  // Re-check the authority condition at acceptance. The inviter can move after
+  // opening the 30-second invite, and every follow-up command may arrive before
+  // the next tick's drift sweep. Without this check, both clients can complete
+  // a remote item and copper transfer inside that same event-loop turn.
+  if (dist2d(r.e.pos, inviter.pos) > TRADE_RANGE) {
+    ctx.error(r.meta.entityId, 'Target is too far away to trade.');
+    return;
+  }
   if (ctx.trades.has(invite.fromPid) || ctx.trades.has(r.meta.entityId)) {
     ctx.error(r.meta.entityId, 'That player is already trading.');
     return;

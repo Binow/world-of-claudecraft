@@ -110,20 +110,15 @@ export const GROUND_PICKUP_PROVING_QUESTS: readonly string[] = [
   'q_glimmermere_light',
 ];
 
-// The highest level any giantslayer-creditable mob can ever spawn at: S-rank
-// rift floors now hold a flat level 23 (rift/ranks.ts RIFT_MAX_MOB_LEVEL),
-// heroic instances pin every mob to 22 (content/dungeon_difficulty.ts), and
-// nothing else exceeds the player cap itself (dummies, the world boss, and
-// owned pets are excluded from the killing-blow credit). cmb_giantslayer needs
-// a blow five levels up, so past this ceiling minus five (23 - 5 = 18) the
-// deed is permanently out of reach; a capped player (20) is at level 20 which
-// is above 18, so the deed IS permanently stranded in rifts for capped
-// characters and the retro auto-heal DOES fire. Giantslayer is no longer
-// earnable inside S-rank rifts (maintainer-accepted in v0.23.0 rank retune).
+// The highest level any giantslayer-creditable mob can spawn at. Shattered
+// Reach world mobs reach the level-40 cap; dummies, world bosses, and owned
+// pets remain excluded from credit.
+// cmb_giantslayer needs a killing blow five levels above the player, so this
+// ceiling also controls when the retroactive stranded-deed repair may run.
 // PINNED: shipping a higher-level creditable mob is a conscious re-decision of
 // the stranded threshold (the content-integrity test cross-checks the ceiling
 // against the real tables).
-export const MAX_CREDITABLE_MOB_LEVEL = 23;
+export const MAX_CREDITABLE_MOB_LEVEL = 40;
 
 // How many recent unlock ids the IWorldDeeds.deedsRecent() read returns, on
 // every host: the Sim serves its live grant order, the online client fetches

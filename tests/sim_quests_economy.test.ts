@@ -239,6 +239,26 @@ describe('food, drink, vendor', () => {
     expect(sim.countItem('wolf_fang')).toBe(1);
   });
 
+  it('currently lets a fresh paladin liquidate free starter gear for 145 copper', () => {
+    const sim = new Sim({
+      seed: 42,
+      playerClass: 'paladin',
+      autoEquip: true,
+      world: VENDOR_TEST_WORLD,
+    });
+    const wilkes = [...sim.entities.values()].find((e) => e.templateId === 'trader_wilkes')!;
+    teleportTo(sim, wilkes.pos.x + 2, wilkes.pos.z);
+
+    sim.unequipItem('mainhand');
+    sim.unequipItem('offhand');
+    sim.unequipItem('chest');
+    sim.sellItem('training_mace');
+    sim.sellItem('eastbrook_buckler');
+    sim.sellItem('recruit_tunic');
+
+    expect(sim.copper).toBe(145);
+  });
+
   it('vendor buyback restores recently sold gear for the sale price', () => {
     const sim = makeScopedSim(VENDOR_TEST_WORLD, 'warrior');
     const wilkes = [...sim.entities.values()].find((e) => e.templateId === 'trader_wilkes')!;

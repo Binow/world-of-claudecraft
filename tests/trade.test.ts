@@ -135,6 +135,20 @@ describe('trade module (direct, no Sim)', () => {
     expect(h.tradeInvites.has(2)).toBe(false);
   });
 
+  it('rejects an invite accepted after either player moves out of trade range', () => {
+    const h = makeTradeCtx();
+    h.addPlayer(1, 'Ayla', 0, 0);
+    h.addPlayer(2, 'Borin', 3, 0);
+    tradeMod.tradeRequest(h.ctx, 2, 1);
+
+    h.entities.get(1).pos.x = 999;
+    tradeMod.tradeAccept(h.ctx, 2);
+
+    expect(tradeMod.tradeFor(h.ctx, 1)).toBe(null);
+    expect(h.tradeInvites.has(2)).toBe(false);
+    expect(h.events.some((e) => e.type === 'error' && /too far away/.test(e.text))).toBe(true);
+  });
+
   it('a pending invitation blocks a second request', () => {
     const h = makeTradeCtx();
     h.addPlayer(1, 'Ayla', 0, 0);
@@ -158,6 +172,20 @@ describe('trade module (direct, no Sim)', () => {
     expect(h.events.filter((e) => e.type === 'log' && e.text === 'Trade cancelled.').length).toBe(
       2,
     );
+  });
+
+  it('cancels an open trade when either participant dies', () => {
+    const h = makeTradeCtx();
+    h.addPlayer(1, 'Ayla', 0, 0);
+    h.addPlayer(2, 'Borin', 1, 0);
+    tradeMod.tradeRequest(h.ctx, 2, 1);
+    tradeMod.tradeAccept(h.ctx, 2);
+
+    h.entities.get(1).dead = true;
+    tradeMod.updateTradesAndInvites(h.ctx);
+
+    expect(tradeMod.tradeFor(h.ctx, 1)).toBe(null);
+    expect(tradeMod.tradeFor(h.ctx, 2)).toBe(null);
   });
 
   // A dedicated fake ctx factory, not the shared makeTradeCtx bag store: this one

@@ -34,7 +34,7 @@ import {
   installRiftUpgrade,
 } from './upgrader_draft';
 
-export const RIFT_MIN_LEVEL = 20;
+export const RIFT_MIN_LEVEL = 40;
 
 export const RIFT_PORTAL_FIRST_AT = 120;
 export const RIFT_PORTAL_LIFETIME = 2 * 60 * 60;

@@ -149,7 +149,7 @@ describe('rift portals: one-per-zone rotation scheduler', () => {
     const events = spawnDuePortal(sim);
     // One portal per eligible zone, all distinct zones, in a single pass.
     const zones = eligibleRiftZones();
-    expect(zones.length).toBe(11);
+    expect(zones.length).toBe(15);
     expect(sim.naturalRiftPortals.length).toBe(zones.length);
     expect(new Set(sim.naturalRiftPortals.map((q) => q.zoneId)).size).toBe(zones.length);
     for (const p of sim.naturalRiftPortals) {

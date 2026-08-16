@@ -864,6 +864,19 @@ describe('quality-tiered enchanting gains', () => {
     expect(meta.craftSkills.enchanting).toBe(1);
   });
 
+  it('currently turns a freely generated starter buckler into materials and skill', () => {
+    const sim = makeSim();
+    const pid = sim.playerId;
+    const meta = sim.players.get(pid)!;
+    sim.addItem('eastbrook_buckler', 1, pid);
+
+    const result = resolveDisenchant(sim.ctx, pid, 'eastbrook_buckler');
+
+    expect(result.ok).toBe(true);
+    expect(sim.countItem('arcane_dust', pid)).toBeGreaterThan(0);
+    expect(meta.craftSkills.enchanting).toBe(1);
+  });
+
   it('a crafted signed disenchant keeps material rewards but grants no enchanting skill', () => {
     const sim = makeSim();
     const pid = sim.playerId;

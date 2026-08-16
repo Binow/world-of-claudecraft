@@ -216,6 +216,14 @@ export const guideStrings = {
       galeName: 'The Galecrest',
       galeBlurb:
         'Sea-cliffs and howling downs where the wind never rests and Wickharbor shuts its doors tight.',
+      glasswake_coastName: 'Glasswake Coast',
+      glasswake_coastBlurb: 'A glass-bright coast where the first planar breach split the sea.',
+      cinderstep_expanseName: 'Cinderstep Expanse',
+      cinderstep_expanseBlurb: 'An upward-burning waste where breach-forges build an alien army.',
+      umbral_marchName: 'Umbral March',
+      umbral_marchBlurb: 'A midnight country where shadows steal names from the living.',
+      crownfall_frontierName: 'Crownfall Frontier',
+      crownfall_frontierBlurb: 'The broken Meridian Crown turns above the final breach.',
       // A cap-level zone has min === max, so the two-number band would read
       // "Levels 20 to 20" on the landing grid. Five of the fourteen zones are
       // single-level, so they take this phrasing instead.
@@ -1591,6 +1599,19 @@ export const guideStrings = {
       'A tropical tangle of palms, white sand, and loud birds, with the beach-town of Drifthaven keeping a fire lit on the strand.',
     gardenBlurb:
       'A hedge-maze garden realm still trimmed by no gardener anyone has seen, entered past Hedgewick and its fountain courts.',
+    glasswake_coastBlurb: 'A coast of suspended seas and mirror-bright scars, defended from Vigil Harbor.',
+    cinderstep_expanseBlurb: 'A burning frontier where fire falls upward into the enemy forges.',
+    umbral_marchBlurb: 'A land trapped at midnight, held back by the lanterns of one last bastion.',
+    crownfall_frontierBlurb: 'A battlefield caught across broken hours beneath the Meridian Crown.',
+
+    glasswake_coastGreeting: 'Charts are promises. The sea has broken every one of mine.',
+    glasswake_coastGreeter: 'Navigator Sera, Vigil Harbor',
+    cinderstep_expanseGreeting: 'We will break the forge before it shapes another soldier.',
+    cinderstep_expanseGreeter: 'Marshal Vael, Emberward',
+    umbral_marchGreeting: 'Say your name aloud, and draw steel if the dark answers first.',
+    umbral_marchGreeter: 'Sister Lume, Lantern Bastion',
+    crownfall_frontierGreeting: 'We lost seven times. The eighth hour belongs to you.',
+    crownfall_frontierGreeter: 'Chronarch Ren, Last Meridian',
 
     // One quotable hub greeting per zone, keyed by biome. Speaker names are proper nouns
     // (passed as raw text in world.ts), so only the spoken line is a key here.
@@ -1659,6 +1680,10 @@ export const guideStrings = {
       'Drifthaven keeps its fire on the beach. The Tanglemouth is where the river meets the green wall; the Palmstrand runs white and warm along the surf; the Emerald Tangle and the Vinefall swallow the interior; the Sapphire Lagoon glows clear and deep; and the Sunken Idol watches from beneath the water.',
     gardenPlaceNotes:
       'Hedgewick waits at the Garden Gate. The Parterre Walk blooms in clipped color; Dawnhold Castle drills its knights behind new walls; the Petal Pond drifts pink the year round; the Old Mill turns over its own ring beds; the Great Maze rearranges its manners for every guest, its arches watched by leafy foxes; the North Watch keeps the exit road; the Lily Basin rests beyond it all; and the Fountain Court still runs clear at the garden heart.',
+    glasswake_coastPlaceNotes: 'Vigil Harbor watches the Mirror Strand and the Tidebreak Scar.',
+    cinderstep_expansePlaceNotes: 'Emberward faces the Falling Furnace and Ashen Convergence.',
+    umbral_marchPlaceNotes: 'Lantern Bastion guards the Long Shadow and the Null Cathedral.',
+    crownfall_frontierPlaceNotes: 'Last Meridian stands before the Broken Hours and Crownfall.',
 
     // Brightwood Glade vignette, distilled spoiler-safe.
     gladeTitle: 'A quiet corner: Brightwood Glade',
