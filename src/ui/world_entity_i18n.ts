@@ -229,6 +229,23 @@ const MOB_IDS = [
   'wildheart_hexcaller',
   'wildheart_beastmaster',
   'wildheart_high_priest',
+  // Shattered Reach
+  'glasswake_siren',
+  'mirrorclaw',
+  'tidebreak_reaver',
+  'ixara_tide_unmade',
+  'cinderstep_forgeling',
+  'furnace_hound',
+  'convergence_binder',
+  'magron_forge_tyrant',
+  'shadow_lost',
+  'null_acolyte',
+  'memory_devourer',
+  'vespera_name_eater',
+  'hourless_soldier',
+  'crownshard_drake',
+  'meridian_breaker',
+  'aevum_crown_beyond',
 ] as const;
 
 const NPC_IDS = [
@@ -333,6 +350,11 @@ const NPC_IDS = [
   'tinker_gizzel', // crafting-station master: toolworks (Eastbrook, zone 1)
   'tanner_hesk', // crafting-station master: tannery (Fenbridge, zone 2)
   'alchemist_verane', // crafting-station master: apothecary (Highwatch, zone 3)
+  // Shattered Reach
+  'navigator_sera',
+  'marshal_vael',
+  'sister_lume',
+  'chronarch_ren',
 ] as const;
 
 const QUEST_IDS = [
@@ -545,6 +567,15 @@ const QUEST_IDS = [
   'q_gc_the_far_shore',
   'q_gc_dead_mens_cargo',
   'q_gc_the_wreck_warden',
+  // Shattered Reach
+  'q_sr_first_shard',
+  'q_sr_tide_unmade',
+  'q_sr_fire_without_fuel',
+  'q_sr_forge_tyrant',
+  'q_sr_lanterns_against_night',
+  'q_sr_name_eater',
+  'q_sr_the_last_meridian',
+  'q_sr_crown_beyond_time',
 ] as const;
 
 const ZONE_IDS = [
@@ -562,6 +593,11 @@ const ZONE_IDS = [
   'evergarden',
   'galecrest',
   'farshore_isle',
+  // Shattered Reach
+  'glasswake_coast',
+  'cinderstep_expanse',
+  'umbral_march',
+  'crownfall_frontier',
 ] as const;
 const DUNGEON_IDS = [
   'hollow_crypt',

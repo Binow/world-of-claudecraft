@@ -6843,10 +6843,11 @@ export function normAngle(a: number): number {
 // Classic progression formulas
 // ---------------------------------------------------------------------------
 
-// XP required to go from level L to L+1 (classic-era curve values, levels 1..20)
+// XP required to go from level L to L+1 (classic-era curve values, levels 1..40)
 export const XP_TABLE = [
   400, 900, 1400, 2100, 2800, 3600, 4500, 5400, 6500, 7600, 8800, 10100, 11400, 12900, 14400, 16000,
-  17700, 19400, 21300, 23200,
+  17700, 19400, 21300, 23200, 25200, 27300, 29400, 31700, 34000, 36400, 38900, 41400, 44300, 47400,
+  50800, 54500, 58600, 62800, 67100, 71600, 76100, 80800, 85700, 90700,
 ];
 // Procedural Rift rank ladder (C lowest, S highest); tuning per rank lives in
 // rift/portals.ts (RIFT_TIER_INFO). Declared here so Entity can carry it.
@@ -6861,7 +6862,7 @@ export const RIFT_TIER_COLORS: Record<RiftTier, number> = {
   S: 0xffb020,
 };
 
-export const MAX_LEVEL = 20;
+export const MAX_LEVEL = 40;
 
 // Shared sim constants relocated here (C1) so both sim.ts and the extracted damage
 // core (src/sim/combat/damage.ts) can import them without a sim.ts cycle.
@@ -6894,7 +6895,7 @@ export function xpForLevel(level: number): number {
 // At the level cap, XP keeps accruing into a 64-bit lifetime counter that
 // drives a cosmetic *virtual level* so the XP bar keeps "leveling" forever.
 // The threshold table below is the cumulative lifetime XP needed to reach each
-// virtual level. Real levels 1..20 reuse XP_TABLE exactly (so below the cap
+// virtual level. Real levels 1..40 reuse XP_TABLE exactly (so below the cap
 // `virtualLevel(lifetimeXp) === level`); past the cap the per-level cost keeps
 // growing geometrically (RuneScape-style ~10%/level) so the grind has a long
 // tail but the bar always visibly moves. Built once and cached.
@@ -6908,12 +6909,12 @@ export const MAX_VIRTUAL_LEVEL = 200; // table bound; far beyond any reachable l
 const VLEVEL_CUM: number[] = (() => {
   const cum: number[] = [0, 0];
   let total = 0;
-  // real levels: 1→2 … 19→20 come straight from XP_TABLE
+  // real levels: 1 to 2 through 39 to 40 come straight from XP_TABLE
   for (let lvl = 1; lvl < MAX_LEVEL; lvl++) {
     total += XP_TABLE[lvl - 1];
     cum[lvl + 1] = total;
   }
-  // post-cap: continue from the 20→21 step, growing geometrically
+  // post-cap: continue from the 40 to 41 step, growing geometrically
   let step = XP_TABLE[MAX_LEVEL - 1];
   for (let lvl = MAX_LEVEL; lvl < MAX_VIRTUAL_LEVEL; lvl++) {
     total += Math.round(step);
@@ -7197,7 +7198,7 @@ export interface DeedStats {
 // be spammed from a hacked client to inflate the (leaderboard-visible) rank  -
 // the server caps rank at maxPrestigeRank(lifetimeXp) regardless of how many
 // prestige commands arrive.
-export const PRESTIGE_XP_PER_RANK = xpForLevel(MAX_LEVEL); // = 23,200
+export const PRESTIGE_XP_PER_RANK = xpForLevel(MAX_LEVEL); // = 90,700
 
 // Highest prestige rank the given lifetime XP can support (post-cap XP / cost).
 export function maxPrestigeRank(lifetimeXp: number): number {

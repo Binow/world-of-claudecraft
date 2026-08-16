@@ -4091,6 +4091,14 @@ export const id_ID: EnTranslations = {
         "gardenBlurb": "Sebuah realm labirin semak yang masih dirapikan entah oleh siapa, yang belum pernah terlihat oleh siapa pun, dimasuki melewati Hedgewick dan halaman air mancurnya.",
         "galeName": "Puncak Angin",
         "galeBlurb": "Tebing laut dan padang berangin yang melolong tiada henti, tempat Wickharbor menutup pintu-pintunya rapat-rapat.",
+        "glasswake_coastName": "Glasswake Coast",
+        "glasswake_coastBlurb": "A glass-bright coast where the first planar breach split the sea.",
+        "cinderstep_expanseName": "Cinderstep Expanse",
+        "cinderstep_expanseBlurb": "An upward-burning waste where breach-forges build an alien army.",
+        "umbral_marchName": "Umbral March",
+        "umbral_marchBlurb": "A midnight country where shadows steal names from the living.",
+        "crownfall_frontierName": "Crownfall Frontier",
+        "crownfall_frontierBlurb": "The broken Meridian Crown turns above the final breach.",
         "levelsCap": "Level {level}"
       },
       "group": {
@@ -4994,6 +5002,18 @@ export const id_ID: EnTranslations = {
       "galeBlurb": "Tebing laut dan perbukitan melolong tempat angin tak pernah beristirahat, Suar Tua tak pernah padam, dan Wickharbor menutup rapat pintu-pintunya.",
       "jungleBlurb": "Sebuah belukar tropis berisi pohon palem, pasir putih, dan burung-burung berkicau riuh, dengan kota pantai Drifthaven menjaga api tetap menyala di pesisir.",
       "gardenBlurb": "Sebuah alam taman labirin pagar yang masih rapi terpangkas tanpa tukang kebun yang pernah terlihat siapa pun, dimasuki lewat Hedgewick dan pelataran air mancurnya.",
+      "glasswake_coastBlurb": "A coast of suspended seas and mirror-bright scars, defended from Vigil Harbor.",
+      "cinderstep_expanseBlurb": "A burning frontier where fire falls upward into the enemy forges.",
+      "umbral_marchBlurb": "A land trapped at midnight, held back by the lanterns of one last bastion.",
+      "crownfall_frontierBlurb": "A battlefield caught across broken hours beneath the Meridian Crown.",
+      "glasswake_coastGreeting": "Charts are promises. The sea has broken every one of mine.",
+      "glasswake_coastGreeter": "Navigator Sera, Vigil Harbor",
+      "cinderstep_expanseGreeting": "We will break the forge before it shapes another soldier.",
+      "cinderstep_expanseGreeter": "Marshal Vael, Emberward",
+      "umbral_marchGreeting": "Say your name aloud, and draw steel if the dark answers first.",
+      "umbral_marchGreeter": "Sister Lume, Lantern Bastion",
+      "crownfall_frontierGreeting": "We lost seven times. The eighth hour belongs to you.",
+      "crownfall_frontierGreeter": "Chronarch Ren, Last Meridian",
       "valeGreeting": "Jaga bilahmu tetap dekat. Lembah ini tak lagi seperti dulu.",
       "valeGreeter": "Marshal Redbrook, Eastbrook",
       "marshGreeting": "Berhenti di gerbang. Lewat alang-alang itu, rawa yang akan membunuh untuk kami.",
@@ -5033,6 +5053,10 @@ export const id_ID: EnTranslations = {
       "galePlaceNotes": "Wickharbor bersandar melawan angin. Jalan Angin adalah jalan tebing masuk; Perbukitan Lolongan bergulung tanpa pohon di bawah badai; Suar Tua telah menyala selama yang bisa diingat siapa pun; Tebing Curam jatuh curam ke air; Ladang Bangkai Kapal menjaga kejujuran pesisir; dan Danau Cermin adalah satu-satunya hal yang diam di seluruh alam ini.",
       "junglePlaceNotes": "Drifthaven menjaga apinya di pantai. Muara Belukar adalah tempat sungai bertemu tembok hijau; Pesisir Palem membentang putih dan hangat di sepanjang ombak; Belukar Zamrud dan Air Terjun Sulur menelan pedalaman; Laguna Safir bersinar jernih dan dalam; dan Arca Tenggelam mengawasi dari bawah air.",
       "gardenPlaceNotes": "Hedgewick menanti di Gerbang Taman. Jalan Parterre mekar dalam warna yang tertata rapi; Kastel Dawnhold melatih para ksatrianya di balik tembok baru; Kolam Kelopak melayang merah muda sepanjang tahun; Kilang Tua memutar bedengannya sendiri; Labirin Besar mengatur ulang caranya untuk setiap tamu, lengkungannya diawasi oleh rubah-rubah berdaun; Pos Jaga Utara menjaga jalan keluar; Cekungan Lili beristirahat di luar semua itu; dan Pelataran Air Mancur masih mengalir jernih di jantung taman.",
+      "glasswake_coastPlaceNotes": "Vigil Harbor watches the Mirror Strand and the Tidebreak Scar.",
+      "cinderstep_expansePlaceNotes": "Emberward faces the Falling Furnace and Ashen Convergence.",
+      "umbral_marchPlaceNotes": "Lantern Bastion guards the Long Shadow and the Null Cathedral.",
+      "crownfall_frontierPlaceNotes": "Last Meridian stands before the Broken Hours and Crownfall.",
       "gladeTitle": "Sebuah sudut yang tenang: Brightwood Glade",
       "gladeBody": "Tidak setiap kisah di Lembah ini tentang yang mati. Di utara, sebuah hutan kecil yang dibasuh sinar matahari bernama Brightwood Glade menjaga iramanya sendiri yang lebih lembut, serba jalan setapak yang tenang dan cahaya berbintik di bawah dahan. Ia adalah penyeimbang lembut bagi jejak yang sedang kamu ikuti, dan layak dikunjungi saat jalan memberimu ruang untuk mengembara.",
       "worldBossTitle": "Saat puncak terjaga: sang bos dunia",
@@ -13585,6 +13609,54 @@ export const id_ID: EnTranslations = {
       "wildheart_high_priest": {
         "name": "Zulgar, Suara Cekungan"
       },
+      "glasswake_siren": {
+        "name": "Glasswake Siren"
+      },
+      "mirrorclaw": {
+        "name": "Mirrorclaw"
+      },
+      "tidebreak_reaver": {
+        "name": "Tidebreak Reaver"
+      },
+      "ixara_tide_unmade": {
+        "name": "Ixara, Tide Unmade"
+      },
+      "cinderstep_forgeling": {
+        "name": "Cinderstep Forgeling"
+      },
+      "furnace_hound": {
+        "name": "Furnace Hound"
+      },
+      "convergence_binder": {
+        "name": "Convergence Binder"
+      },
+      "magron_forge_tyrant": {
+        "name": "Magron the Forge Tyrant"
+      },
+      "shadow_lost": {
+        "name": "Shadow-Lost"
+      },
+      "null_acolyte": {
+        "name": "Null Acolyte"
+      },
+      "memory_devourer": {
+        "name": "Memory Devourer"
+      },
+      "vespera_name_eater": {
+        "name": "Vespera the Name-Eater"
+      },
+      "hourless_soldier": {
+        "name": "Hourless Soldier"
+      },
+      "crownshard_drake": {
+        "name": "Crownshard Drake"
+      },
+      "meridian_breaker": {
+        "name": "Meridian Breaker"
+      },
+      "aevum_crown_beyond": {
+        "name": "Aevum, Crown Beyond Time"
+      },
       "ironvein_foreman": {
         "name": "Mandor Ironvein"
       },
@@ -14147,6 +14219,26 @@ export const id_ID: EnTranslations = {
         "name": "Alkemis Verane",
         "title": "Master Apoteker",
         "greeting": "Ukur dua kali dan tuang sekali, {className}. Apoteker tidak mempunyai kesabaran terhadap reagen yang tumpah."
+      },
+      "navigator_sera": {
+        "name": "Navigator Sera",
+        "title": "Warden of Vigil Harbor",
+        "greeting": "Charts are promises. The sea has broken every one of mine."
+      },
+      "marshal_vael": {
+        "name": "Marshal Vael",
+        "title": "Commander of Emberward",
+        "greeting": "The enemy forges soldiers from the breach itself. We will break the mold."
+      },
+      "sister_lume": {
+        "name": "Sister Lume",
+        "title": "Keeper of the Last Lantern",
+        "greeting": "Say your name aloud. If the March answers first, draw your weapon."
+      },
+      "chronarch_ren": {
+        "name": "Chronarch Ren",
+        "title": "Warden of the Last Meridian",
+        "greeting": "We have lost this battle seven times. You are the difference the eighth hour did not contain."
       },
       "tidewatcher_ondrel": {
         "name": "Ondrel Vane",
@@ -16207,6 +16299,86 @@ export const id_ID: EnTranslations = {
           }
         }
       },
+      "q_sr_first_shard": {
+        "title": "The First Shard",
+        "text": "The breach strengthens while the first shard remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The First Shard objective"
+          }
+        }
+      },
+      "q_sr_tide_unmade": {
+        "title": "The Tide Unmade",
+        "text": "The breach strengthens while the tide unmade remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Tide Unmade objective"
+          }
+        }
+      },
+      "q_sr_fire_without_fuel": {
+        "title": "Fire Without Fuel",
+        "text": "The breach strengthens while fire without fuel remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Fire Without Fuel objective"
+          }
+        }
+      },
+      "q_sr_forge_tyrant": {
+        "title": "The Forge Tyrant",
+        "text": "The breach strengthens while the forge tyrant remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Forge Tyrant objective"
+          }
+        }
+      },
+      "q_sr_lanterns_against_night": {
+        "title": "Lanterns Against Night",
+        "text": "The breach strengthens while lanterns against night remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Lanterns Against Night objective"
+          }
+        }
+      },
+      "q_sr_name_eater": {
+        "title": "The Name-Eater",
+        "text": "The breach strengthens while the name-eater remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Name-Eater objective"
+          }
+        }
+      },
+      "q_sr_the_last_meridian": {
+        "title": "The Last Meridian",
+        "text": "The breach strengthens while the last meridian remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "The Last Meridian objective"
+          }
+        }
+      },
+      "q_sr_crown_beyond_time": {
+        "title": "Crown Beyond Time",
+        "text": "The breach strengthens while crown beyond time remains unfinished. Carry the fight beyond our walls, {playerName}.",
+        "completion": "The line holds and the breach recoils. You have bought this frontier another dawn, {playerName}.",
+        "objectives": {
+          "0": {
+            "label": "Crown Beyond Time objective"
+          }
+        }
+      },
       "q_drowned_choir": {
         "title": "Paduan Suara Tenggelam",
         "text": "Para pengarung tak bergerak sendiri. Di antara mereka berjalan para Pemuja Tenggelam, sekte yang karam bersama kuil, masih dalam busana lapuk, masih menyanyikan doa dari batu karang tepi pantai. Bungkam delapan dari mereka, dan bawakan padaku enam persembahan yang mereka bawa. Aku ingin tahu apa yang hendak mereka berikan pada dewi mereka.",
@@ -16671,6 +16843,66 @@ export const id_ID: EnTranslations = {
           },
           "4": {
             "label": "Ladang Rift"
+          }
+        }
+      },
+      "glasswake_coast": {
+        "name": "Glasswake Coast",
+        "welcome": "The sea hangs in shining walls above a coast cut by the first planar breach.",
+        "pois": {
+          "0": {
+            "label": "Vigil Harbor"
+          },
+          "1": {
+            "label": "The Mirror Strand"
+          },
+          "2": {
+            "label": "Tidebreak Scar"
+          }
+        }
+      },
+      "cinderstep_expanse": {
+        "name": "Cinderstep Expanse",
+        "welcome": "Fire falls upward across the Expanse, feeding an army forged between worlds.",
+        "pois": {
+          "0": {
+            "label": "Emberward"
+          },
+          "1": {
+            "label": "The Falling Furnace"
+          },
+          "2": {
+            "label": "Ashen Convergence"
+          }
+        }
+      },
+      "umbral_march": {
+        "name": "Umbral March",
+        "welcome": "Noonday casts a midnight shadow here, and names fade from abandoned graves.",
+        "pois": {
+          "0": {
+            "label": "Lantern Bastion"
+          },
+          "1": {
+            "label": "The Long Shadow"
+          },
+          "2": {
+            "label": "Null Cathedral"
+          }
+        }
+      },
+      "crownfall_frontier": {
+        "name": "Crownfall Frontier",
+        "welcome": "Fragments of the Meridian Crown turn above the final breach, each caught in a different hour.",
+        "pois": {
+          "0": {
+            "label": "Last Meridian"
+          },
+          "1": {
+            "label": "The Broken Hours"
+          },
+          "2": {
+            "label": "Crownfall"
           }
         }
       }

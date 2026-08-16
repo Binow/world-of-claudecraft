@@ -6,7 +6,7 @@
 import type { TranslationKey } from '../ui/i18n';
 import { GUIDE_ZONES, type GuideZoneInfo } from './content.generated';
 
-export const LEVEL_CAP = 20;
+export const LEVEL_CAP = 40;
 
 /**
  * The level a character must reach before a rift portal will let it through
@@ -15,7 +15,7 @@ export const LEVEL_CAP = 20;
  * that equality, so a future cap raise that leaves rifts behind reds CI instead of
  * quietly turning the page into a lie.
  */
-export const RIFT_MIN_LEVEL = 20;
+export const RIFT_MIN_LEVEL = 40;
 
 /**
  * The level the stablemaster will teach Riding at (MOUNT_TRAIN_MIN_LEVEL in
@@ -67,11 +67,22 @@ export interface ZoneTeaser {
 //
 // One rule when adding a zone: every stem must be unique across GUIDE_ZONES. Give any
 // zone whose biome is already spoken for a stem of its own here, and nowhere else.
-const ZONE_KEY_STEM: Record<string, string> = { farshore_isle: 'farshore' };
+const ZONE_KEY_STEM: Record<string, string> = {
+  farshore_isle: 'farshore',
+  glasswake_coast: 'glasswake_coast',
+  cinderstep_expanse: 'cinderstep_expanse',
+  umbral_march: 'umbral_march',
+  crownfall_frontier: 'crownfall_frontier',
+};
 
 /** The stem that names a zone's curated catalog keys and its world-page anchor. */
 export function zoneKeyStem(zone: GuideZoneInfo): string {
   return ZONE_KEY_STEM[zone.id] ?? zone.biome;
+}
+
+/** A unique slug for links and card identity, even when zones share presentation copy. */
+export function zoneSlug(zone: GuideZoneInfo): string {
+  return zoneKeyStem(zone);
 }
 
 // Every teaser row is derived from the generated zone list, so the landing page can
@@ -84,7 +95,7 @@ export const ZONE_TEASERS: ZoneTeaser[] = [...GUIDE_ZONES]
   .map((zone) => {
     const stem = zoneKeyStem(zone);
     return {
-      id: stem,
+      id: zoneSlug(zone),
       nameKey: `guide.home.world.${stem}Name` as TranslationKey,
       blurbKey: `guide.home.world.${stem}Blurb` as TranslationKey,
       min: zone.min,

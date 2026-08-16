@@ -335,6 +335,14 @@ export function loadConfig(env: NodeJS.ProcessEnv): Config {
     throw new Error('DATABASE_URL is required but was not set');
   }
 
+  // This switch gives every authenticated player access to the full cheat
+  // surface, including item grants, arbitrary levels, teleportation and
+  // invulnerability. Documentation alone is not a production boundary: fail
+  // boot before the realm can advertise or accept any of those commands.
+  if (env.NODE_ENV === 'production' && env.ALLOW_DEV_COMMANDS === ALLOW_DEV_COMMANDS_ON) {
+    throw new Error('ALLOW_DEV_COMMANDS must not be enabled in production');
+  }
+
   // Validate the flags that only gate behavior elsewhere (throw fast on garbage;
   // never echo a value). parseDispatch below throws on a garbage API_DISPATCH.
   validateBooleanFlag(env, REQUIRE_WEB_LOGIN_ENV);

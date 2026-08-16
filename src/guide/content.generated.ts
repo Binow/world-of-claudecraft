@@ -2373,6 +2373,82 @@ export const GUIDE_ZONES: GuideZoneInfo[] = [
       "burrower",
       "demon"
     ]
+  },
+  {
+    "id": "glasswake_coast",
+    "name": "Glasswake Coast",
+    "min": 21,
+    "max": 25,
+    "biome": "vale",
+    "hub": "Vigil Harbor",
+    "pois": [
+      "Vigil Harbor",
+      "The Mirror Strand",
+      "Tidebreak Scar"
+    ],
+    "welcome": "The sea hangs in shining walls above a coast cut by the first planar breach.",
+    "families": [
+      "beast",
+      "humanoid",
+      "demon"
+    ]
+  },
+  {
+    "id": "cinderstep_expanse",
+    "name": "Cinderstep Expanse",
+    "min": 26,
+    "max": 30,
+    "biome": "ember",
+    "hub": "Emberward",
+    "pois": [
+      "Emberward",
+      "The Falling Furnace",
+      "Ashen Convergence"
+    ],
+    "welcome": "Fire falls upward across the Expanse, feeding an army forged between worlds.",
+    "families": [
+      "beast",
+      "humanoid",
+      "elemental"
+    ]
+  },
+  {
+    "id": "umbral_march",
+    "name": "Umbral March",
+    "min": 31,
+    "max": 35,
+    "biome": "haunt",
+    "hub": "Lantern Bastion",
+    "pois": [
+      "Lantern Bastion",
+      "The Long Shadow",
+      "Null Cathedral"
+    ],
+    "welcome": "Noonday casts a midnight shadow here, and names fade from abandoned graves.",
+    "families": [
+      "humanoid",
+      "undead",
+      "demon"
+    ]
+  },
+  {
+    "id": "crownfall_frontier",
+    "name": "Crownfall Frontier",
+    "min": 36,
+    "max": 40,
+    "biome": "gale",
+    "hub": "Last Meridian",
+    "pois": [
+      "Last Meridian",
+      "The Broken Hours",
+      "Crownfall"
+    ],
+    "welcome": "Fragments of the Meridian Crown turn above the final breach, each caught in a different hour.",
+    "families": [
+      "humanoid",
+      "dragonkin",
+      "demon"
+    ]
   }
 ];
 
@@ -2684,6 +2760,28 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "tint": "#4a8a4e",
         "tintStrength": 0.35,
         "still": "/guide-stills/mob_wolf__4a8a4e__s35.webp"
+      },
+      {
+        "name": "Mirrorclaw",
+        "min": 22,
+        "max": 24,
+        "rare": false,
+        "templateId": "mirrorclaw",
+        "model": "mob_wolf",
+        "tint": "#4d5656",
+        "tintStrength": 0.35,
+        "still": "/guide-stills/mob_wolf__4d5656__s35.webp"
+      },
+      {
+        "name": "Furnace Hound",
+        "min": 27,
+        "max": 29,
+        "rare": false,
+        "templateId": "furnace_hound",
+        "model": "mob_wolf",
+        "tint": "#4d5656",
+        "tintStrength": 0.35,
+        "still": "/guide-stills/mob_wolf__4d5656__s35.webp"
       }
     ]
   },
@@ -3019,6 +3117,50 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "templateId": "hedge_knight",
         "model": "npc_knight",
         "still": "/guide-stills/npc_knight.webp"
+      },
+      {
+        "name": "Glasswake Siren",
+        "min": 21,
+        "max": 23,
+        "rare": false,
+        "templateId": "glasswake_siren",
+        "model": "mob_bandit",
+        "tint": "#6b3a32",
+        "tintStrength": 0.3,
+        "still": "/guide-stills/mob_bandit__6b3a32__s30.webp"
+      },
+      {
+        "name": "Convergence Binder",
+        "min": 29,
+        "max": 30,
+        "rare": false,
+        "templateId": "convergence_binder",
+        "model": "mob_bandit",
+        "tint": "#6b3a32",
+        "tintStrength": 0.3,
+        "still": "/guide-stills/mob_bandit__6b3a32__s30.webp"
+      },
+      {
+        "name": "Null Acolyte",
+        "min": 32,
+        "max": 34,
+        "rare": false,
+        "templateId": "null_acolyte",
+        "model": "mob_bandit",
+        "tint": "#6b3a32",
+        "tintStrength": 0.3,
+        "still": "/guide-stills/mob_bandit__6b3a32__s30.webp"
+      },
+      {
+        "name": "Hourless Soldier",
+        "min": 36,
+        "max": 38,
+        "rare": false,
+        "templateId": "hourless_soldier",
+        "model": "mob_bandit",
+        "tint": "#6b3a32",
+        "tintStrength": 0.3,
+        "still": "/guide-stills/mob_bandit__6b3a32__s30.webp"
       }
     ]
   },
@@ -3177,6 +3319,17 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "tint": "#86988e",
         "tintStrength": 0.25,
         "still": "/guide-stills/skel_minion__86988e__s25.webp"
+      },
+      {
+        "name": "Shadow-Lost",
+        "min": 31,
+        "max": 33,
+        "rare": false,
+        "templateId": "shadow_lost",
+        "model": "skel_minion",
+        "tint": "#86988e",
+        "tintStrength": 0.25,
+        "still": "/guide-stills/skel_minion__86988e__s25.webp"
       }
     ]
   },
@@ -3288,6 +3441,17 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "tint": "#9ab4a0",
         "tintStrength": 0.55,
         "still": "/guide-stills/mob_ghost__9ab4a0__s55.webp"
+      },
+      {
+        "name": "Cinderstep Forgeling",
+        "min": 26,
+        "max": 28,
+        "rare": false,
+        "templateId": "cinderstep_forgeling",
+        "model": "mob_elemental",
+        "tint": "#aed6f1",
+        "tintStrength": 0.4,
+        "still": "/guide-stills/mob_elemental__aed6f1.webp"
       }
     ]
   },
@@ -3326,6 +3490,17 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "tint": "#69a06a",
         "tintStrength": 0.08,
         "still": "/guide-stills/mob_dragon_egg__69a06a__s8.webp"
+      },
+      {
+        "name": "Crownshard Drake",
+        "min": 37,
+        "max": 39,
+        "rare": false,
+        "templateId": "crownshard_drake",
+        "model": "mob_dragonkin",
+        "tint": "#bcd2e6",
+        "tintStrength": 0.2,
+        "still": "/guide-stills/mob_dragonkin__bcd2e6__s20.webp"
       }
     ]
   },
@@ -3338,6 +3513,39 @@ export const GUIDE_FAMILIES: GuideFamily[] = [
         "max": 4,
         "rare": false,
         "templateId": "riftspawn",
+        "model": "mob_demonalt",
+        "tint": "#7a3fb0",
+        "tintStrength": 0.35,
+        "still": "/guide-stills/mob_demonalt__7a3fb0__s35.webp"
+      },
+      {
+        "name": "Tidebreak Reaver",
+        "min": 24,
+        "max": 25,
+        "rare": false,
+        "templateId": "tidebreak_reaver",
+        "model": "mob_demonalt",
+        "tint": "#7a3fb0",
+        "tintStrength": 0.35,
+        "still": "/guide-stills/mob_demonalt__7a3fb0__s35.webp"
+      },
+      {
+        "name": "Memory Devourer",
+        "min": 34,
+        "max": 35,
+        "rare": false,
+        "templateId": "memory_devourer",
+        "model": "mob_demonalt",
+        "tint": "#7a3fb0",
+        "tintStrength": 0.35,
+        "still": "/guide-stills/mob_demonalt__7a3fb0__s35.webp"
+      },
+      {
+        "name": "Meridian Breaker",
+        "min": 39,
+        "max": 40,
+        "rare": false,
+        "templateId": "meridian_breaker",
         "model": "mob_demonalt",
         "tint": "#7a3fb0",
         "tintStrength": 0.35,

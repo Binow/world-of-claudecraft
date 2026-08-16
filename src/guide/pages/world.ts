@@ -7,7 +7,7 @@
 import { esc } from '../../ui/esc';
 import { formatNumber, type TranslationKey, t } from '../../ui/i18n';
 import { GUIDE_ZONES, type GuideZoneInfo } from '../content.generated';
-import { zoneKeyStem } from '../data';
+import { zoneKeyStem, zoneSlug } from '../data';
 import { hrefFor } from '../routes';
 import type { GuidePage } from './types';
 import { loreFigure, loreQuote, pageHeader, paras, related } from './ui';
@@ -19,7 +19,7 @@ import { loreFigure, loreQuote, pageHeader, paras, related } from './ui';
 // not simply the biome, and the rule for adding one, live with the map there.
 const keyStem = zoneKeyStem;
 // The stable in-page anchor for a zone card (the map links to it).
-const zoneAnchor = (z: GuideZoneInfo): string => `zone-${keyStem(z)}`;
+const zoneAnchor = (z: GuideZoneInfo): string => `zone-${zoneSlug(z)}`;
 
 const blurbKey = (z: GuideZoneInfo): TranslationKey =>
   `guide.worldPage.${keyStem(z)}Blurb` as TranslationKey;

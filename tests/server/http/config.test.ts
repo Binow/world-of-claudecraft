@@ -182,10 +182,16 @@ describe('loadConfig', () => {
     expect(loadConfig({ ...MIN_ENV, METRICS_TOKEN: 'scrape-me' }).metricsToken).toBe('scrape-me');
   });
 
-  it('parses ALLOW_DEV_COMMANDS=1 as true and anything else as false', () => {
+  it('parses ALLOW_DEV_COMMANDS=1 as true outside production and fails closed in production', () => {
     expect(loadConfig({ ...MIN_ENV, ALLOW_DEV_COMMANDS: '1' }).allowDevCommands).toBe(true);
     expect(loadConfig({ ...MIN_ENV, ALLOW_DEV_COMMANDS: 'true' }).allowDevCommands).toBe(false);
     expect(loadConfig({ ...MIN_ENV, ALLOW_DEV_COMMANDS: '0' }).allowDevCommands).toBe(false);
+    expect(() =>
+      loadConfig({ ...MIN_ENV, NODE_ENV: 'production', ALLOW_DEV_COMMANDS: '1' }),
+    ).toThrow(/ALLOW_DEV_COMMANDS/);
+    expect(() =>
+      loadConfig({ ...MIN_ENV, NODE_ENV: 'production', ALLOW_DEV_COMMANDS: '1' }),
+    ).toThrow(/production/);
   });
 
   it('strictly parses PROVISION_TEST_ACCOUNTS and keeps it off by default', () => {
